@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandwich Defense - A Simple Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>🥪 Sandwich Defense 🥪</h1>
+            <p class="subtitle">Save the school from zombie invasion!</p>
+        </div>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="info-label">Zombies Converted:</span>
+                <span class="info-value" id="zombiesConverted">0</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Sandwiches Thrown:</span>
+                <span class="info-value" id="sandwichesThrown">0</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Lives:</span>
+                <span class="info-value" id="lives">3</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Wave:</span>
+                <span class="info-value" id="wave">1</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="1000" height="600"></canvas>
+
+        <div class="game-controls">
+            <button id="startBtn" class="btn btn-primary">Start Game</button>
+            <button id="pauseBtn" class="btn btn-secondary" disabled>Pause</button>
+        </div>
+
+        <div class="instructions">
+            <h3>How to Play:</h3>
+            <ul>
+                <li><strong>Arrow Keys:</strong> Aim the sandwich launcher</li>
+                <li><strong>Spacebar:</strong> Throw a sandwich at the zombies</li>
+                <li><strong>Goal:</strong> Convert zombies before they reach you!</li>
+                <li>Hit a zombie to convert it and earn 10 points</li>
+                <li>Lose a life if a zombie reaches your defensive line</li>
+            </ul>
+        </div>
+
+        <div id="gameOverScreen" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">Game Over!</h2>
+                <p id="gameOverMessage">Final Score: 0</p>
+                <button id="restartBtn" class="btn btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
